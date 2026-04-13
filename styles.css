@@ -17,7 +17,13 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7.5rem;
+}
+[id] {
+  scroll-margin-top: 7.5rem;
+}
 body {
   margin: 0;
   font-family: "Manrope", sans-serif;
@@ -720,7 +726,14 @@ h3 { font-size: 1.55rem; }
   }
 
   .hero-stats { grid-template-columns: 1fr; }
+  .hero-showcase { order: -1; }
+  .brand-panel {
+    text-align: center;
+  }
   .brand-lockup { grid-template-columns: 1fr; justify-items: flex-start; }
+  .brand-lockup.large-lockup {
+    justify-items: center;
+  }
   .brand-title strong { font-size: 4.2rem; }
   .brand-seal {
     width: 9rem;
@@ -729,9 +742,18 @@ h3 { font-size: 1.55rem; }
 }
 
 @media (max-width: 760px) {
+  html {
+    scroll-padding-top: 12rem;
+  }
+  [id] {
+    scroll-margin-top: 12rem;
+  }
   .page-shell { width: min(100% - 1rem, 1240px); }
   .nav, .topbar { flex-wrap: wrap; }
   .landing-hero, .section { padding: 1.5rem; }
+  .landing-hero {
+    gap: 1rem;
+  }
   .landing-services,
   .slot-grid,
   .team-grid-five,
@@ -745,5 +767,8 @@ h3 { font-size: 1.55rem; }
   #logo-watermark-canvas { width: min(120vw, 980px); }
   .logo-spotlight {
     min-height: 13rem;
+  }
+  .brand-copy small {
+    max-width: 20ch;
   }
 }
