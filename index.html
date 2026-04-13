@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chirva Barber | Barberia premium</title>
+  <meta
+    name="description"
+    content="Chirva Barber: una experiencia visual premium con servicios, tienda, identidad de marca y acceso separado a la agenda por barbero."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="landing-page">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Chirva Barber">
+        <span class="brand-mark" aria-hidden="true">
+          <img
+            class="brand-mark-image"
+            src="./Vinilo%20con%20logo%20de%20Chirva%20Barber%20Shop.png"
+            alt=""
+          >
+        </span>
+        <span class="brand-copy">
+          <strong>Chirva Barber</strong>
+          <small>Barberia, tienda y agenda premium</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#barberia">Barberia</a>
+        <a href="./agenda.html">Agenda</a>
+      </nav>
+
+      <a class="button button-dark" href="./agenda.html">Ir a agenda</a>
+    </header>
+
+    <main>
+      <section class="landing-hero" id="inicio">
+        <div class="logo-watermark" aria-hidden="true">
+          <canvas id="logo-watermark-canvas"></canvas>
+          <div id="logo-watermark-fallback" class="watermark-fallback">
+            <span>CB</span>
+            <strong>CHIRVA BARBER</strong>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Barberia premium en Bogota</p>
+          <h1>Una marca con presencia propia, no una pagina generica.</h1>
+          <p class="lead">
+            Reorganicé la experiencia para que la home venda la barbería: identidad visual fuerte, resumen del negocio,
+            servicios, tienda y ambiente de marca. La agenda queda aparte, como un flujo dedicado y limpio.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-accent" href="./agenda.html">Reservar cita</a>
+            <a class="button button-ghost" href="#tienda">Ver tienda</a>
+          </div>
+        </div>
+
+        <aside class="hero-showcase">
+          <article class="brand-panel">
+            <p class="eyebrow">Identidad visual</p>
+            <div class="brand-lockup large-lockup">
+              <div class="brand-seal">
+                <img
+                  class="vinyl-reference"
+                  src="./Vinilo%20con%20logo%20de%20Chirva%20Barber%20Shop.png"
+                  alt="Vinilo con logo de Chirva Barber Shop"
+                >
+              </div>
+              <div class="brand-title">
+                <strong>CHIRVA</strong>
+                <span>BARBER</span>
+                <small>Logo protagonista con presencia editorial</small>
+              </div>
+            </div>
+            <div class="logo-spotlight" aria-label="Logo principal de Chirva Barber">
+              <canvas id="logo-spotlight-canvas" class="logo-spotlight-canvas"></canvas>
+              <div id="logo-spotlight-fallback" class="logo-spotlight-fallback">
+                <span>CB</span>
+                <strong>CHIRVA BARBER</strong>
+              </div>
+            </div>
+            <p class="brand-note">Una identidad visual fuerte, pensada para que la marca se sienta propia desde el primer vistazo.</p>
+          </article>
+
+          <article class="promo-panel">
+            <p class="eyebrow">Experiencia</p>
+            <h2>Corte, tienda, marca y agenda en una identidad coherente.</h2>
+            <p>
+              La agenda ya no compite con la portada. Ahora la home inspira y vende; la agenda vive en una pantalla separada.
+            </p>
+          </article>
+        </aside>
+      </section>
+
+      <section class="section split-highlight" id="barberia">
+        <div>
+          <p class="eyebrow">Resumen</p>
+          <h2>Chirva Barber es una experiencia completa.</h2>
+          <p class="section-copy">
+            Corte premium, detalle de barba, asesoría de estilo y productos para mantener el look fuera de la barbería.
+            Esta primera pantalla ahora funciona como carta de presentación real del negocio.
+          </p>
+        </div>
+
+        <div class="metrics-grid">
+          <article>
+            <strong>5</strong>
+            <span>Barberos de ejemplo</span>
+          </article>
+          <article>
+            <strong>6</strong>
+            <span>Servicios con precios reales</span>
+          </article>
+          <article>
+            <strong>4.9</strong>
+            <span>Experiencia premium objetivo</span>
+          </article>
+          <article>
+            <strong>24/7</strong>
+            <span>Agenda disponible online</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="servicios">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Servicios</p>
+            <h2>Catalogo claro y listo para vender</h2>
+          </div>
+          <a class="section-link" href="./agenda.html">Abrir agenda</a>
+        </div>
+
+        <div class="service-grid landing-services">
+          <article class="service-card featured">
+            <span class="service-tag">Top</span>
+            <h3>Corte clasico</h3>
+            <p>Perfilado limpio, degradado y acabado con producto.</p>
+            <div><strong>45 min</strong><span>$22.000 COP</span></div>
+          </article>
+          <article class="service-card">
+            <h3>Corte + barba</h3>
+            <p>Diseño de barba, toalla caliente y terminacion premium.</p>
+            <div><strong>60 min</strong><span>$32.000 COP</span></div>
+          </article>
+          <article class="service-card">
+            <h3>Corte + cejas</h3>
+            <p>Look completo con correccion de ceja y detalle frontal.</p>
+            <div><strong>50 min</strong><span>$25.000 COP</span></div>
+          </article>
+          <article class="service-card">
+            <h3>Barba express</h3>
+            <p>Recorte, perfilado y acabado con balsamo.</p>
+            <div><strong>25 min</strong><span>$15.000 COP</span></div>
+          </article>
+          <article class="service-card">
+            <h3>Diseño freestyle</h3>
+            <p>Lineas, detalles y trabajo personalizado segun estilo.</p>
+            <div><strong>20 min extra</strong><span>desde $8.000 COP</span></div>
+          </article>
+          <article class="service-card">
+            <h3>Combo VIP</h3>
+            <p>Corte, barba, cejas y masaje capilar breve.</p>
+            <div><strong>75 min</strong><span>$45.000 COP</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section shop-section" id="tienda">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Tienda</p>
+            <h2>Productos que aumentan el ticket de la barberia</h2>
+            <p class="section-copy">
+              No solo grooming: la tienda puede vender productos de cuidado, ropa, accesorios y cualquier linea que quieras sumar a la marca.
+            </p>
+          </div>
+        </div>
+
+        <div class="shop-admin-note">
+          <strong>Modo administrador:</strong> agrega o quita secciones y productos desde `store-config.js`. La pagina los acomoda automaticamente.
+        </div>
+
+        <div id="store-sections" class="store-sections"></div>
+      </section>
+
+      <section class="section gallery-banner">
+        <article class="gallery-card wide">
+          <p>Reserva profesional</p>
+          <h2>Agenda con tu barbero, elige servicio, horario disponible y confirma tu cita en un flujo dedicado.</h2>
+          <a class="button button-accent" href="./agenda.html">Entrar a la agenda</a>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="store-config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

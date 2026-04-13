@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chirva Barber | Agenda</title>
+  <meta
+    name="description"
+    content="Agenda por barbero con seleccion de servicio, fecha, hora, bloqueo de horarios, confirmacion, cancelacion y reprogramacion."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="agenda-page">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Ir al inicio de Chirva Barber">
+        <span class="brand-mark" aria-hidden="true">
+          <img
+            class="brand-mark-image"
+            src="./Vinilo%20con%20logo%20de%20Chirva%20Barber%20Shop.png"
+            alt=""
+          >
+        </span>
+        <span class="brand-copy">
+          <strong>Chirva Barber</strong>
+          <small>Agenda individual por barbero</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="./index.html">Inicio</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#calendario">Calendario</a>
+        <a href="#reservas">Reservas</a>
+      </nav>
+
+      <a class="button button-dark" href="./index.html">Volver a home</a>
+    </header>
+
+    <main>
+      <section class="section booking-section" id="agenda">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Agenda</p>
+            <h1 class="agenda-title">Reserva una cita de prueba</h1>
+          </div>
+          <button class="button button-ghost" id="seed-demo-bookings" type="button">Cargar agenda demo</button>
+        </div>
+
+        <div class="booking-layout">
+          <form class="booking-form" id="booking-form">
+            <div class="field-group">
+              <label for="client-name">Nombre del cliente</label>
+              <input id="client-name" name="clientName" type="text" placeholder="Ej. Julian Tellez" required>
+            </div>
+
+            <div class="field-group">
+              <label for="client-contact">WhatsApp o correo</label>
+              <input id="client-contact" name="clientContact" type="text" placeholder="3001234567 o correo@dominio.com" required>
+            </div>
+
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="service-select">Servicio</label>
+                <select id="service-select" name="serviceId" required></select>
+              </div>
+
+              <div class="field-group">
+                <label for="barber-select">Barbero</label>
+                <select id="barber-select" name="barberId" required></select>
+              </div>
+            </div>
+
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="booking-date">Fecha</label>
+                <input id="booking-date" name="date" type="date" required>
+              </div>
+
+              <div class="field-group">
+                <label for="time-select">Hora disponible</label>
+                <select id="time-select" name="time" required>
+                  <option value="">Selecciona primero servicio, barbero y fecha</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="summary-card">
+              <p class="summary-label">Resumen</p>
+              <h3>Listo para reservar</h3>
+              <div class="summary-grid">
+                <span>Servicio</span>
+                <strong id="summary-service">-</strong>
+                <span>Duracion</span>
+                <strong id="summary-duration">-</strong>
+                <span>Precio</span>
+                <strong id="summary-price">-</strong>
+                <span>Barbero</span>
+                <strong id="summary-barber">-</strong>
+              </div>
+            </div>
+
+            <button class="button button-accent button-submit" type="submit">Confirmar reserva</button>
+          </form>
+
+          <aside class="booking-sidebar">
+            <article class="status-card">
+              <p class="eyebrow">Confirmacion automatica</p>
+              <div id="confirmation-panel">
+                <h3>Aun no hay reserva</h3>
+                <p>Cuando confirmes una cita, aqui veras el resumen, el estado de confirmacion y el recordatorio.</p>
+              </div>
+            </article>
+
+            <article class="status-card">
+              <p class="eyebrow">Horas disponibles</p>
+              <div class="slots-panel" id="slot-preview">
+                <p>Selecciona servicio, barbero y fecha para ver horarios libres.</p>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="barberos">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Barberos</p>
+            <h2>5 perfiles de ejemplo para pruebas</h2>
+          </div>
+          <span class="section-note">Cada uno tiene horario y agenda individual.</span>
+        </div>
+
+        <div class="team-grid team-grid-five" id="barber-cards"></div>
+      </section>
+
+      <section class="section calendar-section" id="calendario">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Calendario</p>
+            <h2>Vista diaria por barbero</h2>
+          </div>
+          <span class="section-note">Los horarios ocupados se bloquean automaticamente.</span>
+        </div>
+
+        <div class="calendar-toolbar">
+          <div class="field-group compact">
+            <label for="calendar-date">Fecha del calendario</label>
+            <input id="calendar-date" type="date">
+          </div>
+          <button class="button button-ghost" id="clear-bookings" type="button">Limpiar reservas de prueba</button>
+        </div>
+
+        <div class="calendar-grid" id="calendar-grid"></div>
+      </section>
+
+      <section class="section reservations-section" id="reservas">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Reservas</p>
+            <h2>Cancelar o reprogramar citas</h2>
+          </div>
+          <span class="section-note">Todo queda guardado en este navegador para tus pruebas.</span>
+        </div>
+
+        <div class="reservation-list" id="reservation-list">
+          <p class="empty-state">Todavia no hay reservas creadas.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
