@@ -1,3 +1,13 @@
+window.shopConfig = {
+  name: "Chirva Barber",
+  // Numero de WhatsApp del negocio (formato: codigo pais + numero, sin +)
+  // Ejemplo Colombia: 573001234567
+  whatsappPhone: "573001234567",
+  address: "Bogota, Colombia",
+  // PIN para acceder al panel de administrador
+  adminPin: "1234"
+};
+
 window.storeSections = [
   {
     id: "grooming",
